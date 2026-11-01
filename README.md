@@ -4,8 +4,6 @@
 
 I support business users, configure and maintain workstations, and troubleshoot day-to-day technical issues. I also develop hands-on skills in **Windows and Linux administration, networking, virtualization, self-hosting, cybersecurity, and automation** through practical homelab projects.
 
-Currently, I work as an **IT Specialist at INS Wrocław**, providing IT support for business clients, including Kessel and Panasonic.
-
 ---
 
 ## 👨‍💻 About Me
