@@ -1,8 +1,8 @@
 # Hi there, I'm Jakub Kołkowski 👋
 
-### IT Specialist • IT Support • Systems & Networking
+### Junior IT Specialist • IT Support • Systems & Networking
 
-I support business users, configure and maintain workstations, and troubleshoot day-to-day technical issues. I also develop hands-on skills in **Windows and Linux administration, networking, virtualization, self-hosting, cybersecurity, and automation** through practical homelab projects.
+I am developing practical experience in IT support, workstation configuration, and day-to-day troubleshooting. I also build hands-on skills in **Windows and Linux administration, networking, virtualization, self-hosting, cybersecurity, and automation** through personal lab projects.
 
 ---
 
@@ -54,31 +54,6 @@ An Ubuntu Server environment with **hardened SSH, Samba, WordPress on a LAMP sta
 A Bash security tool that analyzes SSH logs, detects the active SSH port and brute-force sources, and can optionally block malicious IP addresses with UFW.
 
 `Bash` `OpenSSH` `UFW` `Log Analysis`
-
----
-
-## 💼 Professional Experience
-
-### IT Specialist — INS Wrocław
-**2026 – Present**
-
-- IT support for business clients, including Kessel and Panasonic.
-- End-user support and troubleshooting of day-to-day technical issues.
-- Configuration and maintenance of workstations and software.
-
-### Junior IT Network Installer — M3 Group
-**2026**
-
-- Installed cable routes and structured low-voltage cabling.
-- Built and organized network racks, including patch panel and outlet termination.
-- Installed CCTV cameras, wireless access points, and alarm systems.
-
-### Junior Customer Support Specialist — Prociv Sp. z o.o.
-**2025**
-
-- Supported customers through the HelpDesk ticketing system.
-- Managed and maintained WordPress websites.
-- Created technical documentation and user instructions.
 
 ---
 
@@ -143,11 +118,8 @@ A Bash security tool that analyzes SSH logs, detects the active SSH port and bru
 
 ## 🎓 Education
 
-### Uniwersytet Ideis Wrocław
-**M.A. in National Security — Cybersecurity, 2026–2027**
-
-### University of Applied Sciences in Nysa
-**B.Eng. in Computer Science — Network and Information Systems Security, 2022–2026**
+- Engineering degree in Computer Science with a focus on network and information systems security.
+- Continuing education in cybersecurity and national security.
 
 ---
 
@@ -166,7 +138,5 @@ A Bash security tool that analyzes SSH logs, detects the active SSH port and bru
 ## 📫 Let's Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-00C7B7?style=flat-square&logo=githubpages&logoColor=white)](https://dj-kolkol2002.github.io/Portfolio-Card/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jakub%20Kołkowski-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jakub-ko%C5%82kowski-3932912b7/)
-[![Email](https://img.shields.io/badge/Email-jakubkolkowski5%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jakubkolkowski5@gmail.com)
 
 > This profile documents my hands-on work in IT support, systems administration, networking, infrastructure, cybersecurity, and automation.
