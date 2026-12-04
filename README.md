@@ -17,46 +17,6 @@ I am developing practical experience in IT support, workstation configuration, a
 
 ---
 
-## 🚀 Featured Projects
-
-### [Windows Server 2025 — Active Directory & PXE Homelab](https://github.com/dj-kolkol2002/Windows-Server-2025-Active-Directory-PXE-Homelab)
-
-An isolated Windows Server 2025 lab featuring **Active Directory, DNS, DHCP, Group Policy, AGDLP-based file permissions, IIS intranet, and automated Windows 11 deployment with WDS/PXE**.
-
-`Windows Server 2025` `Active Directory` `WDS / PXE` `PowerShell`
-
-### [Company Lab in EVE-NG](https://github.com/dj-kolkol2002/Company-Lab-in-EVE-NG)
-
-A segmented company network with **three VLANs, routing, pfSense firewalling, Cisco switching, Samba services, and Zabbix monitoring through SNMP/SNMPv3**.
-
-`EVE-NG` `pfSense` `Cisco IOSvL2` `Zabbix`
-
-### [Enterprise Homelab Infrastructure & Web Hosting](https://github.com/dj-kolkol2002/Enterprise-Homelab-Infrastructure-Web-Hosting)
-
-A virtualized Proxmox environment with **pfSense, TrueNAS/ZFS, Jellyfin, LEMP web hosting, virtual machines, LXC containers, and secure remote access through Tailscale**.
-
-`Proxmox VE` `TrueNAS / ZFS` `LEMP` `Tailscale`
-
-### [Capyhelp Helpdesk App](https://github.com/dj-kolkol2002/Capyhelp-Helpdesk-App)
-
-A Docker-based helpdesk platform with **ticket management, real-time chat, SLA tracking, PDF reports, ClamAV scanning, and local AI features powered by Ollama**.
-
-`Laravel 13` `Vue 3` `Docker` `Ollama`
-
-### [Ubuntu Server Infrastructure](https://github.com/dj-kolkol2002/Ubuntu-Server-Infrastructure)
-
-An Ubuntu Server environment with **hardened SSH, Samba, WordPress on a LAMP stack, HTTPS, and automated rotating backups using Bash and cron**.
-
-`Ubuntu Server` `OpenSSH` `Samba` `Bash / Cron`
-
-### [SSH Analyzer Linux](https://github.com/dj-kolkol2002/SSH-Analyzer-Linux)
-
-A Bash security tool that analyzes SSH logs, detects the active SSH port and brute-force sources, and can optionally block malicious IP addresses with UFW.
-
-`Bash` `OpenSSH` `UFW` `Log Analysis`
-
----
-
 ## 🛠️ Tech Stack & Skills
 
 ### Infrastructure & Networking
